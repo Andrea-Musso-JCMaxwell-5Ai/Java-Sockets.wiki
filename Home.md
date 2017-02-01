@@ -14,9 +14,9 @@ Questo software è sviluppato con l'obbiettivo di creare un programma che usando
 6. tramite il comando !exit l'utente può uscire;
 7. tramite il comando !clientlist l'utente può visualizzare tutti gli utenti connessi al server;
 8. tramite il comando !group e possibilie vedere i vari comandi della chat;
- 8.1. tramite il comando !newGroup si può creare un nuovo gruppo se il nome del gruppo non è presente in lista; 
- 8.2. tramite il comando !joinGroup ci si può unire al gruppo; 
- 8.3. tramite il comando !listGroup si possono vedere i nomi di tutti i gruppi disponibili.
+ * 8.1. tramite il comando !newGroup si può creare un nuovo gruppo se il nome del gruppo non è presente in lista; 
+ * 8.2. tramite il comando !joinGroup ci si può unire al gruppo; 
+ * 8.3. tramite il comando !listGroup si possono vedere i nomi di tutti i gruppi disponibili.
 
 Per salvare i nickname degli utenti connessi abbiamo utilizzato una lista creata nel ServerTestoMultithreaded, che permette poi successivamente di stampare i nomi dei client connessi tramite il comando !clientlist.
 
