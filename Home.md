@@ -19,7 +19,7 @@ Questo software è sviluppato con l'obbiettivo di creare un programma che usando
  * tramite il comando !listGroup si possono vedere i nomi di tutti i gruppi disponibili;
  * tramite il comando !back e possibile tornare indietro;
 
-Per salvare i nickname degli utenti connessi abbiamo utilizzato una lista creata nel ServerTestoMultithreaded, che permette poi successivamente di stampare i nomi dei client connessi tramite il comando !clientlist.
+Per salvare i nickname degli utenti connessi abbiamo utilizzato una lista creata nel ServerTestoMultithreaded, che permette poi successivamente di stampare i nomi dei client connessi tramite il comando !clientlist oppure di creare una chat di gruppo tramite il comando !group.
 
 ##Lista dei file utilizzati
 ***
