@@ -16,7 +16,8 @@ Questo software è sviluppato con l'obbiettivo di creare un programma che usando
 8. tramite il comando !group e possibilie vedere i vari comandi della chat;
  * tramite il comando !newGroup si può creare un nuovo gruppo se il nome del gruppo non è presente in lista; 
  * tramite il comando !joinGroup ci si può unire al gruppo; 
- * tramite il comando !listGroup si possono vedere i nomi di tutti i gruppi disponibili.
+ * tramite il comando !listGroup si possono vedere i nomi di tutti i gruppi disponibili;
+ * tramite il comando !back e possibile tornare indietro;
 
 Per salvare i nickname degli utenti connessi abbiamo utilizzato una lista creata nel ServerTestoMultithreaded, che permette poi successivamente di stampare i nomi dei client connessi tramite il comando !clientlist.
 
