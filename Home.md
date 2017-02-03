@@ -26,8 +26,8 @@ Per salvare i nickname degli utenti connessi abbiamo utilizzato una lista creata
 ###Server 
  
  * ServerTestoMultiThreaded.java ---> Classe main che crea il thread e contiene la lista degli utenti.
- * SocketWorker.java ---> Questo file rappresenta tutte le funzioni del programma descritte sopra.
-
+ * SocketWorker.java ---> Questo file contiene tutte le funzioni del programma descritte sopra.
+ * ChatGroup ---> classe che contiene l'algoritmo per la gestione delle chat.
 
 ###Client 
 
